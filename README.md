@@ -5,6 +5,7 @@ MCA student at **PCCOE Pune** (Pimpri Chinchwad College of Engineering). I like 
 - 🎓 Currently studying: MCA at PCCOE Pune
 - 🛠️ Recent project: **CampusFind**, a college Lost & Found web app made with Python, Flask and SQLite
 - 📍 Pune, India
+- 🌐 Portfolio: **[ayush27a2.github.io](https://ayush27a2.github.io)**
 
 ## Skills
 
@@ -20,10 +21,12 @@ MCA student at **PCCOE Pune** (Pimpri Chinchwad College of Engineering). I like 
 | Project | About | Links |
 |---|---|---|
 | **CampusFind** | College Lost & Found system: report lost and found items, search, similar-item suggestions, status updates. Data saved in SQLite. | [Live demo](https://campusfind2026.pythonanywhere.com) · [Code](https://github.com/ayush27a2/CampusFind) |
-| **Portfolio** | My personal portfolio website with small front-end projects (Amazon clone, login page, Ludo interface, attendance register). | [Live site](https://ayush27a2.github.io/Portfolio/) · [Code](https://github.com/ayush27a2/Portfolio) |
+| **Personal Portfolio** | My main portfolio website: about me, projects, achievements, skills and a working contact form. | [Live site](https://ayush27a2.github.io) · [Code](https://github.com/ayush27a2/ayush27a2.github.io) |
+| **Front-End Projects** | Small front-end builds from my BCA days (Amazon clone, login page, Ludo interface, attendance register). | [Live site](https://ayush27a2.github.io/Portfolio/) · [Code](https://github.com/ayush27a2/Portfolio) |
 | **PL_Programs** | Practice programs in C and C++. | [Code](https://github.com/ayush27a2/PL_Programs) |
 | **my-certificates** | Certificates I earned during graduation. | [View](https://github.com/ayush27a2/my-certificates) |
 
 ## Connect with me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ayush27a2.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-kumar-a88985352/)
